@@ -35,11 +35,16 @@ List of block:
 - PLL(3ph)
 - Pulse Generator (Thyristor, 6-Pulse)
 # Design Controller
+Parameters:
+- Three-Phase source: 3x380 V, 50 HZ
+- I_dm: 500 A
+- U_dm: 40 V
 The control method used here is using PI controller with the input is I_dm and Id to calculate the open attitudes of thyristors. Then, using this attitudes to generate the pulse (PWM).
 The powergui is 5e-6 (sample time) and stop time is 1.
 First, I used V-I measurements to gather information about the grid voltage Vabc. Due to the very short sampling time, I had to pass the current Id through a low-pass filter to filter out the high-frequency oscillating component. Then, I estimated Id using Idm to calculate the attitude by using saturation block (range -1 1) and acos block.
 Using information such as alpha, wt, etc., I was finally able to calculate the thyristor's on-time by using Pulse Generate block.
-
+# Conclusion
+As can be seen, Ud and Id are very stable at their standard value with a fluctuation of < 5%. Attitude has very small fluctuations around 60 degrees after the state transition. This result can be acceptable.
 <img width="1919" height="904" alt="image" src="https://github.com/user-attachments/assets/49a9cb63-bf44-4e52-a02d-89d8507db857" />
 
 
