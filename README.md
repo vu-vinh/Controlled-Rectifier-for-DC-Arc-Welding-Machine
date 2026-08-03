@@ -16,3 +16,9 @@ Regardless of the type, the welding power source will always have one of two cha
 - Constant current source, or source with a sloped characteristic;
 
 - Constant voltage source, or source with a flat characteristic.
+
+  <img width="398" height="122" alt="image" src="https://github.com/user-attachments/assets/c5a58753-4bef-4ef8-830c-697d2458d580" />
+  transformation structure diagram
+
+  
+
