@@ -21,6 +21,18 @@ Regardless of the type, the welding power source will always have one of two cha
   
   transformation structure diagram
 
-# Design Controller
-In this simulation, i using PI Controller for controlling current
+# Structure of Circuit
+<img width="1486" height="608" alt="image" src="https://github.com/user-attachments/assets/fb0bc9c7-78d4-4135-824b-b17cc4a608e2" />
+
+List of block:
+- Three-Phase source
+- V-I measurement
+- Three-Phase Transformer (Two Windings)
+- Universal Bridge
+- Current Measurement
+- Voltage Measurement
+- Low-Pass Filter (Discrete or Continuous)
+- PLL(3ph)
+- Pulse Generator (Thyristor, 6-Pulse)
+
 
