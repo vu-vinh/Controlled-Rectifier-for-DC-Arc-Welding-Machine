@@ -21,6 +21,6 @@ Regardless of the type, the welding power source will always have one of two cha
   
   transformation structure diagram
 
-  # Design Controller
-  In this simulation, i using PI Controller for controlling current
+# Design Controller
+In this simulation, i using PI Controller for controlling current
 
