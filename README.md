@@ -42,7 +42,7 @@ Parameters:
 - I_dm: 500 A
 - U_dm: 40 V
   
-The control method used here is using PI controller with the input is I_dm and Id to calculate the open attitudes of thyristors. Then, using this attitudes to generate the pulse (PWM).
+The control method used here is using PI controller with the input is I_dm and Id to calculate the open attitudes of thyristors. Then, using this attitudes to generate the Pulse Width Modulation (PWM).
 The powergui is 5e-6 (sample time) and stop time is 1.
 First, I used V-I measurements to gather information about the grid voltage Vabc. Due to the very short sampling time, I had to pass the current Id through a low-pass filter to filter out the high-frequency oscillating component. Then, I estimated Id using Idm to calculate the attitude by using saturation block (range -1 1) and acos block.
 Using information such as alpha, wt, etc., I was finally able to calculate the thyristor's on-time by using Pulse Generate block.
